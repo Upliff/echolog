@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:41:50Z",
+  "updated": "2026-12-29T00:38:12Z",
   "settings": {},
   "games": [
     {
@@ -4001,7 +4001,7 @@
   ],
   "status": {
     "mode": "weekly",
-    "quotaDay": "2026-12-27",
+    "quotaDay": "2026-12-28",
     "quotaUsedToday": 0,
     "quotaUsedThisRun": 0,
     "budget": 8000,
